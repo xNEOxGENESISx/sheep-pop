@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHEEP POP!</title>
+<meta name="claude:search" content="SHEEP POP! is a playable 2027 New Year greeting card. You steer a round 3D sheep around a bold red paper poster and knock the letters of 2027 HAPPY NEW YEAR off the screen until the sun rises on a thank-you message. Japanese by default, with an English switch and small hidden surprises.">
+<meta name="description" content="羊と遊べる2027年の年賀カード。文字をぜんぶ飛ばすと、いいことが待っています。">
+<meta name="theme-color" content="#E2371F">
+<!--og-->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/montserrat-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="vendor/three.module.min.js">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1 class="hide">2027 Happy New Year.</h1>
+<canvas id="stage" tabindex="0" role="application"></canvas>
+<div id="flat"><b>2027</b>HAPPY NEW YEAR.</div>
+
+<header>
+  <b>SHEEP POP!</b>
+  <div>
+    <button id="lang"><span data-l="ja" lang="ja">日本語</span><span data-l="en" lang="en">EN</span></button>
+    <button id="snd" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 9.500v5h3.500L12 19V5L6.500 9.500z" fill="currentColor" stroke-linejoin="round"/><path class="wave" d="M15.500 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11"/><path class="off" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
+  </div>
+</header>
+
+<div id="bar">
+  <button id="hint" class="pill"></button>
+  <div id="left" hidden><span id="pips" aria-hidden="true"></span><span id="count"></span></div>
+  <button id="skip" class="ul"></button>
+  <p id="tip"></p>
+</div>
+<div id="say" aria-hidden="true"></div>
+<div id="call" aria-hidden="true"><span></span></div>
+<svg id="hand" viewBox="0 0 48 60" aria-hidden="true"><path d="M17 33V9a5 5 0 0 1 10 0v17l12 3.500a6 6 0 0 1 4.300 6.600L41.500 48A10 10 0 0 1 31.600 57H25a11 11 0 0 1-8.600-4.200L6.200 39.500a4.700 4.700 0 0 1 6.900-6.300z" fill="#FAF3E6" stroke="#231F1C" stroke-width="3.500" stroke-linejoin="round"/></svg>
+
+<section id="thanks" aria-live="polite">
+  <h2 aria-label="Thank you."></h2>
+  <p id="t1"></p>
+  <p id="t2"></p>
+  <nav><button id="again" class="pill"></button><button id="share" class="pill line" hidden></button></nav>
+</section>
+<footer id="credit"><span>Made with Love</span><span>Yohan</span></footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
