@@ -1,7 +1,10 @@
 {
   // must match the Worker name in the Cloudflare dashboard
   "name": "sheep-pop",
+  "main": "./worker.js",
   "compatibility_date": "2026-12-01",
+  // keep true: the old workers.dev address must stay on so it can redirect
   "workers_dev": true,
-  "assets": { "directory": "./dist" }
+  "routes": [{ "pattern": "sheep.xneoxgenesisx.com", "custom_domain": true }],
+  "assets": { "directory": "./dist", "binding": "ASSETS", "run_worker_first": ["/", "/index.html"] }
 }

@@ -1,7 +1,7 @@
 // Copies site/ to dist/ and writes the social-card tags with an absolute address.
 // Set the SITE_URL build variable to override the public address.
 import {cpSync,readFileSync,rmSync,writeFileSync} from 'node:fs';
-const url=(process.env.SITE_URL||'https://sheep-pop.nacre8s.workers.dev').replace(/\/+$/,'');
+const url=(process.env.SITE_URL||'https://sheep.xneoxgenesisx.com').replace(/\/+$/,'');
 rmSync('dist',{recursive:true,force:true});cpSync('site','dist',{recursive:true});
 if(url&&!/^https:\/\/[\w.-]+(\/[\w./-]*)?$/.test(url))throw new Error('SITE_URL must look like https://example.com');
 const d='羊と遊べる2027年の年賀カード。文字をぜんぶ飛ばすと、いいことが待っています。';

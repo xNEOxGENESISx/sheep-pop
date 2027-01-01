@@ -2,7 +2,7 @@
 
 A playable New Year card. Steer the sheep, knock **2027 HAPPY NEW YEAR.** off the poster, and see what rises.
 
-**Play: https://sheep-pop.nacre8s.workers.dev**
+**Play: https://sheep.xneoxgenesisx.com**
 
 ![SHEEP POP!](site/og.png)
 
