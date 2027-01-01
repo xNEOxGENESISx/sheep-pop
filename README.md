@@ -38,5 +38,5 @@ The numbers that change the feel are in `TUNE` at the top of `site/main.js`.
 
 ## Credits
 
-Made with Love, Yohan. Playful type inspired by [moji.dance](https://moji.dance/).
+Made with Love. Playful type inspired by [moji.dance](https://moji.dance/).
 Built with [Three.js](https://threejs.org/) (MIT). Montserrat, Anton and Noto Sans JP (SIL OFL 1.1).
