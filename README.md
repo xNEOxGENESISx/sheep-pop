@@ -2,6 +2,8 @@
 
 A playable New Year card. Steer the sheep, knock **2027 HAPPY NEW YEAR.** off the poster, and see what rises.
 
+**Play: https://sheep-pop.nacre8s.workers.dev**
+
 ![SHEEP POP!](site/og.png)
 
 ## Play
@@ -28,7 +30,7 @@ npm run deploy   # build and publish to Cloudflare
 
 1. In Cloudflare, create a Worker by importing this repository. The Worker name must be `sheep-pop`, or change `name` in `wrangler.jsonc` to match.
 2. Build command: `npm run build`. Deploy command: `npx wrangler deploy`.
-3. After the first deploy, add the build variable `SITE_URL` with the public address, then redeploy. X and LINE need it to show the preview image.
+3. Every push to `main` is published automatically. If the address changes, set the build variable `SITE_URL` so the preview image on X and LINE keeps working.
 
 ## Tuning
 
